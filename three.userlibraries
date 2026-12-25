@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="Dart SDK">
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/async" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/cli" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/collection" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/convert" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/core" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/developer" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/ffi" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/html" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/indexed_db" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/io" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/isolate" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/js" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/js_util" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/math" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/mirrors" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/svg" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/typed_data" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/web_audio" />
+    <archive path="C:/Users/pc/OneDrive/Desktop/dart-sdk/lib/web_gl" />
+  </library>
+</eclipse-userlibraries>
+
